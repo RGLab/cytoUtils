@@ -8,6 +8,7 @@ Description: extending openCyto framework
 License: GPL2
 LazyData: TRUE
 Suggests: testthat, flowWorkspaceData, openCyto
-Imports: flowWorkspace, flowCore, ncdfFlow, data.table,SummarizedExperiment,SingleCellExperiment,ks,TreeSummarizedExperiment
+Imports: flowWorkspace, flowCore, ncdfFlow, data.table,SummarizedExperiment,SingleCellExperiment,ks,TreeSummarizedExperiment,
+    dplyr, flowClust, flowViz, S4Vectors, tibble, tidyr
 LinkingTo: cpp11
 RoxygenNote: 7.2.1
